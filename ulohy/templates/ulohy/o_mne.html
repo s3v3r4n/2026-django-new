@@ -1,0 +1,15 @@
+<h1>Volám sa {{ meno }} </h1>
+<p>Mám {{ vek }} rokov</p>
+{% if vek >=  18  %}
+<p> Som plnoletý </p>
+{% else %}
+<p>Niesom plnoletý</p>
+{% endif %}
+<h2>Zaluby<h2>
+<ul>
+    {% for z in zaluby %}
+    <li>{{ z }}</li>
+    {% empty %}
+    <li>prazdny</li>
+    {% endfor %}
+</ul>
