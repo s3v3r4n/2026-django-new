@@ -1,0 +1,20 @@
+<div style="border: 2px solid black;">
+
+<h1>{{meno}}</h1>
+<h3> {{trieda}} </h3>
+{%if vek < 18%}
+    <p>Som neplnoletý</p>
+{%else%}
+    <p>Som plnoletý</p>
+{%endif%}
+
+<h2>Moje obľúbené predmety:</h2>
+<ol>
+{%for p in predmety%}
+<li>{{p}}</li>
+{%endfor%}
+</ol>
+
+
+
+</div>

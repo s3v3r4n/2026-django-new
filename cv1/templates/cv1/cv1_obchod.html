@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Obchod – výpis produktov</title>
+</head>
+<body>
+    <h1>Ponuka produktov</h1>
+
+    <form method="GET">
+        <label for="max_cena">Filter ceny:</label>
+        <input type="number" step="any" name="max_cena" id="max_cena" value="{{ max_cena }}">
+        <button type="submit">Filtrovať</button>
+    </form>
+
+    <br>
+
+    <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+            <tr>
+                <th>Názov produktu</th>
+                <th>Cena</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for produkt in produkty %}
+            <tr>
+                <td>{{ produkt.nazov }}</td>
+                <td>
+                    {% if produkt.cena < 5 %}
+                        <strong>{{ produkt.cena|floatformat:2 }} €</strong>
+                    {% else %}
+                        {{ produkt.cena|floatformat:2 }} €
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>
