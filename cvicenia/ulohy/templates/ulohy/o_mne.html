@@ -1,3 +1,6 @@
+{% extends "ulohy/base.html" %}
+{% block titulok%}Súčet{%endblock%}
+{%block obsah%}
 <h1>Volám sa {{ meno }}</h1>
 {% if vek >= 18 %}
     <p>Som dospelý.</p>
@@ -14,3 +17,4 @@
       <li>Nemám žiadne záľuby.</li>
   {% endfor %}
 </ul>
+{% endblock %}

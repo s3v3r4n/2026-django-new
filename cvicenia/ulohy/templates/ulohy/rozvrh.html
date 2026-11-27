@@ -1,3 +1,6 @@
+{% extends "ulohy/base.html" %}
+{% block titulok%}Súčet{%endblock%}
+{%block obsah%}
 <h1>{{ den }}</h1>
 <table border="1">
     <tr> <th>hodina</th> <th>predmet</th> </tr>
@@ -12,3 +15,4 @@
     </tr>
     {% endfor %}
 </table>
+{% endblock %}

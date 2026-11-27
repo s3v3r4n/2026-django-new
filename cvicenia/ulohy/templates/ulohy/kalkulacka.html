@@ -1,3 +1,6 @@
+{% extends "ulohy/base.html" %}
+{% block titulok%}Súčet{%endblock%}
+{%block obsah%}
 <h1>Kalkulačka</h1>
 <form method="post">
     {% csrf_token %}
@@ -17,3 +20,4 @@
 {% elif vysledok is not None %}
     <p>Výsledok: {{ vysledok }}</p>
 {% endif %}
+{% endblock %}

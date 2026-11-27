@@ -98,3 +98,7 @@ def vek(request):
             return render(request, 'ulohy/vek.html', {"error": "Zadaný dátum je v budúcnosti."})
 
     return render(request, 'ulohy/vek.html', {"vek": vek})
+
+
+def index(request):
+    return render(request, "ulohy/index.html")

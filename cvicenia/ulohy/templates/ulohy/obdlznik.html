@@ -1,3 +1,6 @@
+{% extends "ulohy/base.html" %}
+{% block titulok%}Súčet{%endblock%}
+{%block obsah%}
 <h1>Obdĺžnik</h1>
 
 <form method="post">
@@ -17,4 +20,5 @@
     <p>Obvod: {{ vysledky.obvod }}</p>
     <p>Obsah: {{ vysledky.obsah }}</p>
 {% endif %}
+{% endblock %}
 

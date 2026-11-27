@@ -1,3 +1,6 @@
+{% extends "ulohy/base.html" %}
+{% block titulok%}Súčet{%endblock%}
+{%block obsah%}
 <h1>Pozdrav:</h1>
 <form method="get">
     <label >Meno:</label>
@@ -8,3 +11,5 @@
 {% if meno %}
     <p>Ahoj, {{ meno }}!</p>
 {% endif %}
+{% endblock %}
+{% endblock %}

@@ -1,3 +1,6 @@
+{% extends "ulohy/base.html" %}
+{% block titulok%}Súčet{%endblock%}
+{%block obsah%}
 <h1>Vek</h1>
 
 <form method="post">
@@ -19,4 +22,5 @@
 {% elif vek %}
     <p>Vek: {{ vek }}</p>
 {% endif %}
+{% endblock %}
 

@@ -1,3 +1,6 @@
+{% extends "ulohy/base.html" %}
+{% block titulok%}Súčet{%endblock%}
+{%block obsah%}
 <h1>Súčet dvoch čísel</h1>
 <form method="post">
     {% csrf_token %}
@@ -12,3 +15,4 @@ if
 {% if vysledok %}
     <p>Súčet: {{ vysledok }}</p>
 {% endif %}
+{% endblock %}
